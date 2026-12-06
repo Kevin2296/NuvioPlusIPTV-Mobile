@@ -114,6 +114,7 @@ internal fun LazyListScope.settingsRootContent(
                             isTablet = isTablet,
                             onPageClick = onPageClick,
                         )
+                        NativeBoxRemoteRow(isTablet)
                         PlatformVpnProfilesRow(isTablet)
                         SettingsGroupDivider(isTablet = isTablet)
                         SettingsPageRow(
